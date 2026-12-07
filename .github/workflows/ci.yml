@@ -30,7 +30,7 @@ jobs:
       - name: hadolint
         env:
           # renovate: datasource=docker depName=hadolint/hadolint
-          HADOLINT_VERSION: v2.15.1
+          HADOLINT_VERSION: v2.16.1
         run: docker run --rm -i -v "$PWD/.hadolint.yaml:/.config/hadolint.yaml:ro" "hadolint/hadolint:$HADOLINT_VERSION" <Dockerfile
       - name: actionlint
         run: go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.12
