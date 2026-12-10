@@ -2,7 +2,7 @@
 # Base: official runner image (Ubuntu 24.04, git, jq, curl, unzip, sudo, docker CLI).
 # Self-update is disabled (entrypoint.sh): a new runner version is a new image
 # (renovate bumps this tag), GitHub stops sending jobs to runners that are too old.
-FROM ghcr.io/actions/actions-runner:2.338.2@sha256:6d0b2d80d80f143f77dcb676e50920100bbb547e39e883454d57f45ab8c31300
+FROM ghcr.io/actions/actions-runner:2.339.0@sha256:10b27a808cadac719f97ba54e0aad3f97de2809fae33a9d7c0e7173147952359
 
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=mikefarah/yq
