@@ -16,7 +16,7 @@ jobs:
     permissions:
       contents: write # delete dev pre-releases of closed pull requests
       pull-requests: write # add labels
-    uses: spali/.github/.github/workflows/pr.yml@db96245cb85489fe8bd5b8a00ec05a030fb6e97e # v5.9.0
+    uses: spali/.github/.github/workflows/pr.yml@a087be3760e53ad484e6c84f7f36276db192433e # v5.10.2
 
   image-cleanup:
     needs: pr
@@ -24,4 +24,4 @@ jobs:
     permissions:
       contents: read
       packages: write # delete image versions
-    uses: spali/.github/.github/workflows/image-cleanup.yml@db96245cb85489fe8bd5b8a00ec05a030fb6e97e # v5.9.0
+    uses: spali/.github/.github/workflows/image-cleanup.yml@a087be3760e53ad484e6c84f7f36276db192433e # v5.10.2
